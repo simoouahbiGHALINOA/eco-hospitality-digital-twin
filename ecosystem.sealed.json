@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-hospitality-digital-twin",
+  "iv": "C7xNEsLgdjhIQU_a",
+  "authTag": "GtStX9RaZeOaO8SmeZKEVQ",
+  "ciphertext": "jO4ykXbPZq6NDpA0W4jk2-l2UKXEhVJ-VqjAhvYnAjZAgag-VAv4k3aCwgAaEvIf-CgOjdnoLsHdS46R8yV367sPda3JH2moJkxpgqJgWj3etwwx-zxXKmi12XQNHovigSf4bbJWfyd4NGhilMZflA42YHSv1I621MQZSwmc01IT5lbtFUix3kYqqCYwgEpoIoOicJ4FsQYEi4Ghgk2qDm0y6vGHf67x0Lvf81BHK63cnsNU6nHw2xwDdL2CTRPjImSRt0GOgolS1IxCopGxoJA_l7-_a9_IRZh41M_xLmyVstDXVEMW2MyedbjMqxPH1RYj9BePJSfh0W9WjiN3yJaiy1fNnala-HFnzK0Himxo22Q2ttDzBh_9hVO09YKWZjKc5y5yn-yETRdyu2tocpFhBysL_cpBp0d-Xplr6cErskxYkY7-A2CFHzONq91eBD6GL71SSEgxJc4m9FwrPSB_J6vnp29qR4z9Q8q6ACi_tf9mr2Mv0CDp16AhcxC-f_p6yEeF4G2xedz8kveZr2M1eoCdIK7fPayYh7vnLFQBYHEqVXAaytKLuLJINOk9LgxsauqzbNxLDagvg4FxOFXJXVmkHSECQqdr9rDWrw_f5EoQuDn5pWFhKWjcjoua6EDXjcEE2UjYrR-axXMwjKO7C1LxrP3cyNK3HcTa3VjQMor8MP2Fnr1f40-kPEIDMJpGjqjqnpiyvbAyDDVENKSN-rCYB8frMK8Jgu9eFQjzdhLYE8fZd7ukFjj4EpnXJTXBp5hOgwCwvA",
+  "encryptedAt": "2026-12-11T08:19:08.997Z"
+}
