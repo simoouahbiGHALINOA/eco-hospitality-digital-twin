@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 🧭 🪞 🧬 🧰 🍜 🐿 Hospitality Digital Twin
+## 🌿 Hospitality Digital Twin
 
-**About:** JavaScript digital twin for hospitality room, occupancy and service scenarios.
+**About 🧭:** JavaScript digital twin for hospitality room, 🪞 occupancy and service scenarios. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-hospitality-digital-twin/](https://simoouahbighalinoa.github.io/eco-hospitality-digital-twin/)
+🧬 **Website:** [https://simoouahbighalinoa.github.io/eco-hospitality-digital-twin/](https://simoouahbighalinoa.github.io/eco-hospitality-digital-twin/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍜
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐿 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
